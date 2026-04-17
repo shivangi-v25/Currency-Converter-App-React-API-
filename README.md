@@ -19,5 +19,8 @@ CSS / Tailwind
 User selects currencies → Enters amount → App fetches live data → Shows converted value instantly.
 
 ▶️ Run Locally
+
+```
 npm install
 npm run dev
+```
